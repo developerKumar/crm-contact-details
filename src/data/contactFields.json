@@ -1,0 +1,43 @@
+{
+  "folders": [
+    {
+      "name": "Contact",
+      "fields": [
+        { "key": "firstName", "label": "First Name", "type": "string" },
+        { "key": "lastName", "label": "Last Name", "type": "string" },
+        { "key": "phone", "label": "Phone Number", "type": "phone" },
+        { "key": "email", "label": "Email", "type": "email" },
+        { "key": "address", "label": "Address", "type": "string" }
+      ]
+    },
+    {
+      "name": "Additional Info",
+      "fields": [
+        { "key": "businessName", "label": "Business Name", "type": "string" },
+        { "key": "streetAddress", "label": "Street Address", "type": "string" },
+        { "key": "city", "label": "City", "type": "string" },
+        { "key": "country", "label": "Country", "type": "radio" },
+        { "key": "owner", "label": "Owner", "type": "radio" },
+        { "key": "followers", "label": "Followers", "type": "multi-select" }
+      ]
+    },
+    {
+      "name": "Preferences",
+      "fields": [
+        { "key": "preferredContact", "label": "Preferred Contact Method", "type": "radio" },
+        { "key": "timezone", "label": "Timezone", "type": "string" },
+        { "key": "language", "label": "Language", "type": "string" },
+        { "key": "communicationStyle", "label": "Communication Style", "type": "string" }
+      ]
+    },
+    {
+      "name": "History",
+      "fields": [
+        { "key": "lastContact", "label": "Last Contact Date", "type": "string" },
+        { "key": "totalInteractions", "label": "Total Interactions", "type": "string" },
+        { "key": "averageResponseTime", "label": "Average Response Time", "type": "string" },
+        { "key": "satisfactionScore", "label": "Satisfaction Score", "type": "string" }
+      ]
+    }
+  ]
+} 

@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure fixed height for the entire application on desktop only */
+@media (min-width: 1024px) {
+  html, body, #root {
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  #root {
+    display: flex;
+    flex-direction: column;
+  }
+} 

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "content": "@Aaron Site Inspection completed, heavy moss buildup on north side, moderate algae staining. Customer very satisfied with quote presentation. Chose Premium package. Payment processed via credit card. Mentioned neighbor also needs a quote.",
+    "timestamp": "2 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "2",
+    "content": "Customer mentioned that his pet has anxiety during grooming. Requested a specific time slot with less crowd. Will need to allocate a calm handler for the session.",
+    "timestamp": "2 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "3",
+    "content": "Discussed package upgrade options. Customer is considering the premium monthly grooming plan. Follow up in one week to check on their decision and offer any needed clarification, unless there is a change in course.",
+    "timestamp": "2 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "4",
+    "content": "Follow-up call scheduled for next Tuesday. Customer expressed interest in additional services. Need to prepare detailed proposal for landscaping services.",
+    "timestamp": "3 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "5",
+    "content": "Payment reminder sent. Customer has outstanding balance of $250. Follow up in 3 days if no response.",
+    "timestamp": "4 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "6",
+    "content": "Customer requested emergency service for broken irrigation system. Technician dispatched immediately. Issue resolved within 2 hours.",
+    "timestamp": "5 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "7",
+    "content": "Annual maintenance contract renewal discussion. Customer satisfied with current service level. Contract extended for another year.",
+    "timestamp": "6 hours ago",
+    "isPinned": false
+  },
+  {
+    "id": "8",
+    "content": "New service request: Tree trimming and pruning. Site visit scheduled for Friday. Estimate to be provided within 24 hours.",
+    "timestamp": "7 hours ago",
+    "isPinned": false
+  }
+] 

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "subject": "Set up a new time to follow up on the mail chain issue that we talked about the...",
+    "sender": "Olivia John",
+    "recipient": "To: Me",
+    "timestamp": "5 min ago",
+    "content": "Hey John,\n\nYou Order has reached.\n\nYour Urban Wellness LLP order has arrived in your city. Click the button below to track your order in real-time. Arriving on Tuesday, November 19th.",
+    "actions": ["Track Your Order", "Reply"]
+  },
+  {
+    "id": "2",
+    "subject": "Set up a new time to follow up on the mail chain issue that we talked about the...",
+    "sender": "Olivia John",
+    "recipient": "To: Me",
+    "timestamp": "5 min ago",
+    "content": "Hey John,\n\nYou Order has reached.\n\nYour Urban Wellness LLP order has arrived in your city. Click the button below to track your order in real-time. Arriving on Tuesday, November 19th.",
+    "actions": ["Track Your Order"]
+  },
+  {
+    "id": "3",
+    "subject": "Follow up on previous conversation",
+    "sender": "Olivia John",
+    "recipient": "To: Me",
+    "timestamp": "10 min ago",
+    "content": "Hi there,\n\nJust wanted to check in on the status of our previous discussion. Let me know when you have a moment to chat.",
+    "actions": ["Reply"]
+  },
+  {
+    "id": "4",
+    "subject": "Meeting schedule confirmation",
+    "sender": "Olivia John",
+    "recipient": "To: Me",
+    "timestamp": "15 min ago",
+    "content": "Hello,\n\nConfirming our meeting for tomorrow at 2 PM. Looking forward to our discussion.",
+    "actions": ["Accept", "Decline", "Reply"]
+  },
+  {
+    "id": "5",
+    "subject": "Project update request",
+    "sender": "Olivia John",
+    "recipient": "To: Me",
+    "timestamp": "20 min ago",
+    "content": "Hi,\n\nCould you please provide an update on the project status? We need to review the current progress.",
+    "actions": ["Reply"]
+  },
+  {
+    "id": "6",
+    "subject": "Document review needed",
+    "sender": "Olivia John",
+    "recipient": "To: Me",
+    "timestamp": "25 min ago",
+    "content": "Hello,\n\nI've attached the documents for your review. Please let me know your thoughts.",
+    "actions": ["View Document", "Reply"]
+  }
+] 
